@@ -1,0 +1,9 @@
+Flask
+Flask-SQLAlchemy
+Flask-Bcrypt
+Flask-Cors
+Flask-SocketIO
+groq
+PyPDF2
+mysql-connector-python
+python-dotenv
